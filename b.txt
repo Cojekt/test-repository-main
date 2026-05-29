@@ -1,0 +1,2 @@
+Feature B work
+More feature B
